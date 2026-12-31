@@ -20,6 +20,8 @@ Exit gate:
 
 ## Phase 1 — Provider and broker feasibility research
 
+Status: IN PROGRESS. Preliminary public-document review is recorded in [Provider Research (2026-12-31)](PHASE_001_PROVIDER_RESEARCH_2026-12-31.md). No source or broker is approved; written confirmation and controlled sample tests remain outstanding.
+
 Tasks:
 - Compare Thai market-data options for SET/mai coverage.
 - Compare US market-data options and historical depth.
