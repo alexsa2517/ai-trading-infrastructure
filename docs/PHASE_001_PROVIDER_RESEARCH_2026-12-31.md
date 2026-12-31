@@ -28,7 +28,7 @@
 All sources below are official exchange, broker, or broker-documentation pages. Pages were checked on 2026-12-31.
 
 ### Thailand
-- SET — Equity real-time/delayed trading data, JSON API and published THB 15,000/month internal-use fee: https://www.set.or.th/en/services/connectivity-and-data/data/market-data
+- SET — Equity real-time/delayed trading data, JSON API and published THB 15,000/month internal-use fee: https://www.set.or.th/app/online-data/market-data?lang=en
 - SET — Historical Data Request service and dataset start dates: https://www.set.or.th/en/services/connectivity-and-data/data/data-request
 - SET — Historical Data Request pricing examples, including USD 400 per year for EOD trading data: https://www.set.or.th/en/services/connectivity-and-data/data/historical
 - SET — SMART Marketplace API datasets and free-trial statement: https://www.set.or.th/en/services/connectivity-and-data/data/smart-marketplace
