@@ -30,6 +30,7 @@ Multi-market AI research and paper-trading infrastructure for Thailand and US eq
 - [Broker API Specification](docs/BROKER_API_SPEC.md)
 - [AI Engine Specification](docs/AI_ENGINE_SPEC.md)
 - [Phase 001 Roadmap](docs/PHASE_001_ROADMAP.md)
+- [Phase 001 Provider Research (2026-12-31)](docs/PHASE_001_PROVIDER_RESEARCH_2026-12-31.md)
 
 ## Initial implementation policy
 
@@ -39,4 +40,4 @@ No broker credentials belong in source control. Use environment variables or a m
 
 ## Status
 
-**Phase 0 — Architecture and specifications.** No live execution capability is authorized.
+**Phase 1 — Provider feasibility research in progress.** Preliminary public-document review recorded; no provider/broker approved and no live execution capability authorized.
